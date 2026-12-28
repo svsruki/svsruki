@@ -61,7 +61,31 @@ const svsruki = {
 
 <div align="center">
 
-## 📊 GITHUB ACTIVITY
+
+---
+
+<div align="center">
+
+## ⚡ MY DIGITAL WORLD
+
+<img src="https://img.shields.io/badge/CREATIVE-THINKER-9D4EDD?style=for-the-badge" />
+<img src="https://img.shields.io/badge/CODE-EXPLORER-00D9FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/ALWAYS-LEARNING-FF2DAA?style=for-the-badge" />
+
+<br/><br/>
+
+### 🌌 BUILDING MY OWN UNIVERSE
+
+`IDEAS` → `CODE` → `CREATION`
+
+<br/>
+
+**SVSRUKI © 2026**
+
+</div>
+
+---
+
 
 <img width="95%" src="https://github-readme-stats.vercel.app/api?username=svsruki&show_icons=true&hide_border=true&bg_color=090014&title_color=00D9FF&icon_color=BD00FF&text_color=FFFFFF&ring_color=FF2DAA" />
 
