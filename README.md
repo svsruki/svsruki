@@ -66,4 +66,12 @@ const svsruki = {
 
 <div align="center">
 
+<div align="center">
+
+### 👁️ PROFILE VISITORS
+
+<img src="https://komarev.com/ghpvc/?username=svsruki&label=PROFILE+VIEWS&color=BD00FF&style=for-the-badge" />
+
+</div>
+
 
