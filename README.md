@@ -1,4 +1,3 @@
-
 class rukixd {
     constructor() {
         this.name = "Zâna";
