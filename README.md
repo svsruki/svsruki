@@ -3,11 +3,16 @@
 <!-- Üst Banner (Dalgalı + Mavi Gradient + Büyük zâna) -->
 <img src="https://capsule-render.vercel.app/api?type=wave&color=0:0f172a,50:1d4ed8,100:38bdf8&height=180&section=header&text=z%C3%A2na&fontSize=82&fontColor=ffffff&fontAlignY=38&fontStroke=0f172a&fontStrokeWidth=2" width="100%" />
 
-<br />
+<!-- Banner Altı Kaliteli Simgeler (Terminal / Code / Bolt) -->
+<p>
+  <img src="https://img.shields.io/badge/%3E_%20TERMINAL-0f172a?style=for-the-badge&labelColor=1d4ed8&color=0f172a" alt="Terminal" />
+  <img src="https://img.shields.io/badge/%3C%2F%3E%20DEV-0f172a?style=for-the-badge&labelColor=1d4ed8&color=0f172a" alt="Dev" />
+  <img src="https://img.shields.io/badge/%E2%9A%A1%200xZANA-0f172a?style=for-the-badge&labelColor=1d4ed8&color=0f172a" alt="0xZANA" />
+</p>
 
 <!-- Geçişli (Gradient) Animasyonlu Yazı -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=460&lines=z%C3%A2na+%E2%80%A2+1337;Distopya+Mode;Always+Building" alt="Gradient Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=460&lines=0xZANA+%E2%80%A2+SYSTEM.ONLINE;Distopya+Mode;Always+Building" alt="Gradient Typing SVG" />
 </a>
 
 <br /><br />
@@ -41,20 +46,3 @@
 class Zana {
   constructor() {
     this.name      = "zâna";
-    this.age       = 22;
-    this.location  = "🇹🇷 Türkiye";
-    this.discord   = "zâna";
-    this.discordId = "DISCORD_ID";
-  }
-
-  get stack() {
-    return [
-      "JavaScript",
-      "TypeScript",
-      "Node.js",
-      "React",
-      "C#",
-      "Unity"
-    ];
-  }
-}
