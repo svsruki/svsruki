@@ -1,58 +1,82 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=130&section=header&text=Z%C3%82NA&fontSize=55&fontColor=00FF88&animation=fadeIn&fontAlignY=55" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1020&height=180&section=header&text=Z%C3%82NA&fontSize=65&fontColor=75D9FF&fontAlignY=45&desc=SOFTWARE%20DEVELOPER%20%2F%20CODE%20ENTHUSIAST&descSize=13&descColor=AAB9D3&descAlignY=68" />
 
-### `Software Developer`
+<br/>
 
-**Turning ideas into code.**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1200&color=75D9FF&center=true&vCenter=true&width=500&lines=Designing+with+logic.;Developing+with+purpose.;Turning+concepts+into+code." />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1000&color=00FF88&center=true&vCenter=true&width=435&lines=Python+%2F+JavaScript;Web+Development;Always+building+something." />
+<br/><br/>
+
+<a href="https://github.com/svsruki">
+<img src="https://img.shields.io/badge/GITHUB-0B1020?style=for-the-badge&logo=github&logoColor=75D9FF" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=svsruki&style=for-the-badge&color=334B70&label=VISITORS" />
 
 </div>
 
+<br/>
+
 ---
 
-### `01` — About
+<div align="center">
+
+## 01 / ABOUT
+
+</div>
 
 ```python
-class Zana:
-    name = "Zâna"
-    location = "Türkiye"
+from dataclasses import dataclass
 
-    languages = [
+@dataclass
+class Developer:
+    name: str = "Zâna"
+    location: str = "Türkiye"
+    focus: str = "Software Development"
+
+    languages: tuple = (
         "Python",
         "HTML",
         "CSS",
         "JavaScript"
-    ]
+    )
 
-    def __repr__(self):
-        return "Code is my language."
+    @property
+    def philosophy(self):
+        return "Think. Build. Improve."
+
+
+me = Developer()
 ```
 
-### `02` — Technologies
+---
 
 <div align="center">
+
+## 02 / TECHNOLOGIES
 
 <img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" />
 
 </div>
 
-### `03` — Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-svsruki-00FF88?style=flat-square&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/svsruki)
-
-[![Discord](https://img.shields.io/badge/Discord-xadxaxadx-7289DA?style=flat-square&logo=discord&logoColor=white&labelColor=0D1117)](https://discord.com/)
-
-</div>
-
 ---
 
 <div align="center">
 
-<sub>BUILD • LEARN • REPEAT.</sub>
+## 03 / CONNECT
+
+<a href="https://github.com/svsruki">
+<img src="https://img.shields.io/badge/GitHub-Visit_Profile-75D9FF?style=for-the-badge&logo=github&logoColor=white&labelColor=151F38" />
+</a>
+
+<img src="https://img.shields.io/badge/Discord-xadxaxadx-9B8CFF?style=for-the-badge&logo=discord&logoColor=white&labelColor=151F38" />
+
+<br/><br/>
+
+**THINK DIFFERENT. BUILD BETTER.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0B1020&height=100&section=footer" />
 
 </div>
+
