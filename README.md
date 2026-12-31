@@ -1,31 +1,33 @@
 <div align="center">
 
-<!-- Üst Banner -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=1e3a8a&height=120&section=header&text=z%C3%A2na&fontSize=55&fontColor=ffffff&fontAlignY=55" width="100%" />
+<!-- Üst Banner (Dalgalı + Mavi Gradient + Büyük zâna) -->
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:0f172a,50:1d4ed8,100:38bdf8&height=180&section=header&text=z%C3%A2na&fontSize=82&fontColor=ffffff&fontAlignY=38&fontStroke=0f172a&fontStrokeWidth=2" width="100%" />
 
 <br />
 
-<!-- Alt Başlık -->
-<h3><code>Full-stack &amp; game developer</code></h3>
+<!-- Geçişli (Gradient) Animasyonlu Yazı -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=460&lines=z%C3%A2na+%E2%80%A2+1337;Distopya+Mode;Always+Building" alt="Gradient Typing SVG" />
+</a>
 
-<br />
+<br /><br />
 
 <!-- Sosyal Medya Butonları -->
 <a href="https://www.instagram.com/savasruki1" target="_blank">
-  <img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
+  <img src="https://img.shields.io/badge/INSTAGRAM-0f172a?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
 </a>
 <a href="https://discord.gg/distopya" target="_blank">
-  <img src="https://img.shields.io/badge/DISCORD%20SERVER-000000?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord Server" />
+  <img src="https://img.shields.io/badge/DISCORD%20SERVER-0f172a?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord Server" />
 </a>
 <br />
 <a href="https://discord.com/users/DISCORD_ID" target="_blank">
-  <img src="https://img.shields.io/badge/@Z%C3%82NA-000000?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Profile" />
+  <img src="https://img.shields.io/badge/@Z%C3%82NA-0f172a?style=for-the-badge&logo=discord&logoColor=38BDF8" alt="Discord Profile" />
 </a>
 
 <br /><br />
 
 <!-- Profil Görüntülenme Sayacı -->
-<img src="https://komarev.com/ghpvc/?username=GITHUB_KULLANICI_ADIN&label=PROFILE%20VIEWS&color=000000&labelColor=555555&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=GITHUB_KULLANICI_ADIN&label=PROFILE%20VIEWS&color=1d4ed8&labelColor=0f172a&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
