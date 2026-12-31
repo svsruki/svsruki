@@ -3,7 +3,7 @@
 <!-- Üst Banner (Dalgalı + Mavi Gradient + Büyük zâna) -->
 <img src="https://capsule-render.vercel.app/api?type=wave&color=0:0f172a,50:1d4ed8,100:38bdf8&height=180&section=header&text=z%C3%A2na&fontSize=82&fontColor=ffffff&fontAlignY=38&fontStroke=0f172a&fontStrokeWidth=2" width="100%" />
 
-<!-- Banner Altı Kaliteli Simgeler (Terminal / Code / Bolt) -->
+<!-- Banner Altı Kaliteli Simgeler -->
 <p>
   <img src="https://img.shields.io/badge/%3E_%20TERMINAL-0f172a?style=for-the-badge&labelColor=1d4ed8&color=0f172a" alt="Terminal" />
   <img src="https://img.shields.io/badge/%3C%2F%3E%20DEV-0f172a?style=for-the-badge&labelColor=1d4ed8&color=0f172a" alt="Dev" />
@@ -17,7 +17,7 @@
 
 <br /><br />
 
-<!-- Sosyal Medya Butonları -->
+<!-- Sosyal Medya Bağlantıları -->
 <a href="https://www.instagram.com/savasruki1" target="_blank">
   <img src="https://img.shields.io/badge/INSTAGRAM-0f172a?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
 </a>
@@ -26,23 +26,4 @@
 </a>
 <br />
 <a href="https://discord.com/users/DISCORD_ID" target="_blank">
-  <img src="https://img.shields.io/badge/@Z%C3%82NA-0f172a?style=for-the-badge&logo=discord&logoColor=38BDF8" alt="Discord Profile" />
-</a>
-
-<br /><br />
-
-<!-- Profil Görüntülenme Sayacı -->
-<img src="https://komarev.com/ghpvc/?username=GITHUB_KULLANICI_ADIN&label=PROFILE%20VIEWS&color=1d4ed8&labelColor=0f172a&style=for-the-badge" alt="Profile Views" />
-
-</div>
-
-<br />
-
----
-
-### ⚡ About Me
-
-```js
-class Zana {
-  constructor() {
-    this.name      = "zâna";
+  <img src="
