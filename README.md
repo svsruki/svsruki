@@ -26,4 +26,46 @@
 </a>
 <br />
 <a href="https://discord.com/users/DISCORD_ID" target="_blank">
-  <img src="
+  <img src="https://img.shields.io/badge/@Z%C3%82NA-0f172a?style=for-the-badge&logo=discord&logoColor=38BDF8" alt="Discord Profile" />
+</a>
+
+<br /><br />
+
+<!-- Bağlantılar Altı Profil Sayacı -->
+<img src="https://komarev.com/ghpvc/?username=GITHUB_KULLANICI_ADIN&label=PROFILE%20VIEWS&color=1d4ed8&labelColor=0f172a&style=for-the-badge" alt="Profile Views" />
+
+</div>
+
+<br />
+
+---
+
+### ⚡ About Me
+
+```js
+class Zana {
+  constructor() {
+    this.name      = "zâna";
+    this.age       = 22;
+    this.location  = "🇹🇷 Türkiye";
+    this.discord   = "zâna";
+    this.discordId = "DISCORD_ID";
+  }
+
+  get stack() {
+    return [
+      "JavaScript",
+      "TypeScript",
+      "Node.js",
+      "React",
+      "C#",
+      "Unity"
+    ];
+  }
+
+  get motto() {
+    return "0xZANA :D";
+  }
+}
+
+module.exports = Zana;
