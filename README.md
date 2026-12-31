@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Üst Banner -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=120&section=header&text=z%C3%A2na&fontSize=55&fontColor=ffffff&fontAlignY=45&desc=developer%20%C2%B7%20game%20dev%20%C2%B7%201337&descSize=16&descAlignY=75" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=1e3a8a&height=120&section=header&text=z%C3%A2na&fontSize=55&fontColor=ffffff&fontAlignY=55" width="100%" />
 
 <br />
 
@@ -14,6 +14,10 @@
 <a href="https://www.instagram.com/savasruki1" target="_blank">
   <img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
 </a>
+<a href="https://discord.gg/distopya" target="_blank">
+  <img src="https://img.shields.io/badge/DISCORD%20SERVER-000000?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord Server" />
+</a>
+<br />
 <a href="https://discord.com/users/DISCORD_ID" target="_blank">
   <img src="https://img.shields.io/badge/@Z%C3%82NA-000000?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Profile" />
 </a>
@@ -41,4 +45,14 @@ class Zana {
     this.discordId = "DISCORD_ID";
   }
 
-  get stack
+  get stack() {
+    return [
+      "JavaScript",
+      "TypeScript",
+      "Node.js",
+      "React",
+      "C#",
+      "Unity"
+    ];
+  }
+}
